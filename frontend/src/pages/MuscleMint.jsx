@@ -312,9 +312,9 @@ const About = () => (
     <div className="max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
       <div className="relative">
         <div className="absolute -inset-4 border border-[#A3E635]/30" />
-        <img src={OWNER} alt="Shivam Nagre" className="relative w-full h-[520px] object-cover grayscale hover:grayscale-0 transition-all duration-700" data-testid="owner-photo" />
+        <img src={OWNER} alt="Shivam Nagare" className="relative w-full h-[520px] object-cover grayscale hover:grayscale-0 transition-all duration-700" data-testid="owner-photo" />
         <div className="absolute -bottom-6 -right-6 bg-[#A3E635] text-black px-6 py-4">
-          <div className="mm-display text-2xl">SHIVAM NAGRE</div>
+          <div className="mm-display text-2xl">SHIVAM NAGARE</div>
           <div className="mm-eyebrow text-[10px] text-black/70">Founder · Muscle Mint</div>
         </div>
       </div>
