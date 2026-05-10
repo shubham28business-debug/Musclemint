@@ -698,10 +698,9 @@ const Footer = () => (
           <div className="flex gap-3 text-[#A3A3A3] text-sm">
             <Clock size={16} className="text-[#A3E635] mt-0.5 shrink-0" />
             <div>
-              <div>Mon – Sat</div>
-              <div className="text-white">9:00 AM – 10:00 PM</div>
-              <div className="mt-2">Sunday</div>
-              <div className="text-white">10:00 AM – 9:00 PM</div>
+              <div>Open All 7 Days</div>
+              <div className="text-white text-base mt-1">11:00 AM – 9:00 PM</div>
+              <div className="mt-2 text-xs">Monday – Sunday</div>
             </div>
           </div>
         </div>
