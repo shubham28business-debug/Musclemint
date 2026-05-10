@@ -32,10 +32,10 @@ const WA_LINK = `https://wa.me/91${PHONE}?text=${encodeURIComponent(
 const ADDRESS =
   "Shop No. 3, Gaurav Complex, Shiv Shakti Nagar, Jail Road, Nashik";
 const MAP_QUERY = encodeURIComponent(
-  "Gaurav Complex, Shiv Shakti Nagar, Jail Road, Nashik"
+  "Muscle Mint, Gaurav Complex, Shiv Shakti Nagar, Jail Road, Nashik"
 );
 const MAP_EMBED = `https://www.google.com/maps?q=${MAP_QUERY}&output=embed`;
-const MAP_LINK = `https://www.google.com/maps/search/?api=1&query=${MAP_QUERY}`;
+const MAP_LINK = "https://share.google/N9pbEM6cqSzO6XVou";
 const INSTAGRAM = "https://www.instagram.com/musclemintsupplements";
 const REEL_URL = "https://www.instagram.com/reel/DWG64oXkQyC/embed";
 
