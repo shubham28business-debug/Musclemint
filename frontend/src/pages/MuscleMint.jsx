@@ -747,7 +747,3 @@ export default function MuscleMint() {
     </div>
   );
 }
-   <FloatingWA />
-    </div>
-  );
-}
