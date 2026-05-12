@@ -40,7 +40,7 @@ const INSTAGRAM = "https://www.instagram.com/musclemintsupplements";
 const REEL_URL = "https://www.instagram.com/reel/DWG64oXkQyC/embed";
 
 const LOGO =
-  "https://customer-assets.emergentagent.com/job_03620486-1396-414c-b484-4b538761698b/artifacts/0j0m3xwi_Screenshot%202026-05-10%20094743.png";
+  "https://customer-assets.emergentagent.com/job_fuel-fitness-nasik/artifacts/6w1i5h8c_Screenshot%202026-05-10%20102548.png";
 const OWNER =
   "https://customer-assets.emergentagent.com/job_03620486-1396-414c-b484-4b538761698b/artifacts/hvhgcu40_Gemini_Generated_Image_f7bgqdf7bgqdf7bg.png";
 const SHOP_1 =
@@ -176,13 +176,13 @@ const Navbar = () => {
       className="fixed top-0 left-0 right-0 z-50 backdrop-blur-xl bg-black/70 border-b border-[#262626]"
       data-testid="navbar"
     >
-      <div className="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 h-24 flex items-center justify-between">
         <button
           onClick={() => go("home")}
           className="flex items-center gap-3"
           data-testid="navbar-logo-btn"
         >
-          <img src={LOGO} alt="Muscle Mint" className="h-12 w-12 object-contain bg-white rounded-full p-1" />
+          <img src={LOGO} alt="Muscle Mint" className="h-16 w-16 sm:h-20 sm:w-20 object-contain bg-white rounded-full p-1" />
           <div className="hidden sm:block leading-tight">
             <div className="mm-display text-xl text-white">MUSCLE MINT</div>
             <div className="mm-eyebrow text-[10px]">Nashik · Est. Local</div>
@@ -245,7 +245,7 @@ const Navbar = () => {
 };
 
 const Hero = () => (
-  <section id="home" className="relative pt-20 min-h-screen flex items-center overflow-hidden" data-testid="hero">
+  <section id="home" className="relative pt-24 min-h-screen flex items-center overflow-hidden" data-testid="hero">
     <div className="absolute inset-0">
       <img src={HERO_BG} alt="" className="w-full h-full object-cover opacity-40" />
       <div className="absolute inset-0 bg-gradient-to-r from-black via-black/85 to-black/40" />
@@ -294,8 +294,8 @@ const Hero = () => (
       </div>
 
       <div className="hidden lg:flex lg:col-span-4 justify-end">
-        <div className="relative w-72 h-72 mm-fadeup">
-          <div className="absolute inset-0 bg-[#A3E635] blur-3xl opacity-20 rounded-full" />
+        <div className="relative w-80 h-80 xl:w-96 xl:h-96 mm-fadeup">
+          <div className="absolute inset-0 bg-[#A3E635] blur-3xl opacity-25 rounded-full" />
           <img src={LOGO} alt="Muscle Mint" className="relative w-full h-full object-contain bg-white rounded-full p-6" />
         </div>
       </div>
@@ -655,7 +655,7 @@ const Footer = () => (
       <div className="grid lg:grid-cols-4 gap-10 mb-12">
         <div className="lg:col-span-2">
           <div className="flex items-center gap-3">
-            <img src={LOGO} alt="Muscle Mint" className="h-12 w-12 object-contain bg-white rounded-full p-1" />
+            <img src={LOGO} alt="Muscle Mint" className="h-16 w-16 object-contain bg-white rounded-full p-1" />
             <div>
               <div className="mm-display text-2xl text-white">MUSCLE MINT</div>
               <div className="mm-eyebrow text-[10px]">Fuel Your Fitness Journey</div>
