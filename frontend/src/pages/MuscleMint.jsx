@@ -204,11 +204,11 @@ const Navbar = () => {
 
         <div className="flex items-center gap-3">
           <a
-            href={`tel:${PHONE}`}
+            href={`tel:${TEL}`}
             className="hidden md:inline-flex mm-cta-primary text-sm"
             data-testid="navbar-call-btn"
           >
-            <Phone size={16} /> {PHONE_DISPLAY}
+            <Phone size={16} /> Call Now
           </a>
           <button
             className="lg:hidden text-white p-2"
@@ -234,7 +234,7 @@ const Navbar = () => {
                 {n.label}
               </button>
             ))}
-            <a href={`tel:${PHONE}`} className="mm-cta-primary justify-center" data-testid="mobile-call-btn">
+            <a href={`tel:${TEL}`} className="mm-cta-primary justify-center" data-testid="mobile-call-btn">
               <Phone size={16} /> Call {PHONE_DISPLAY}
             </a>
           </div>
@@ -274,7 +274,7 @@ const Hero = () => (
           >
             Shop Now <ChevronRight size={18} />
           </button>
-          <a href={`tel:${PHONE}`} className="mm-cta-outline" data-testid="hero-call-btn">
+          <a href={`tel:${TEL}`} className="mm-cta-outline" data-testid="hero-call-btn">
             <Phone size={18} /> Call Us
           </a>
         </div>
@@ -376,7 +376,7 @@ const Categories = () => (
         {CATEGORIES.map((c, i) => (
           <a
             key={c.name}
-            href={`tel:${PHONE}`}
+            href={`tel:${TEL}`}
             className={`group relative overflow-hidden mm-card ${c.span} min-h-[260px]`}
             data-testid={`category-${c.name.replace(/[^a-z0-9]+/gi, "-").toLowerCase()}`}
           >
@@ -557,7 +557,7 @@ const Contact = () => {
 
         <div className="grid lg:grid-cols-2 gap-6">
           <div className="space-y-4">
-            <a href={`tel:${PHONE}`} className="mm-card p-6 flex items-center gap-5 group" data-testid="contact-phone">
+            <a href={`tel:${TEL}`} className="mm-card p-6 flex items-center gap-5 group" data-testid="contact-phone">
               <div className="w-12 h-12 bg-[#A3E635] text-black flex items-center justify-center mm-pulse">
                 <Phone size={20} />
               </div>
@@ -672,7 +672,7 @@ const Footer = () => (
             <a href={`https://wa.me/91${PHONE}`} target="_blank" rel="noreferrer" className="w-10 h-10 border border-[#262626] hover:border-[#25D366] hover:text-[#25D366] flex items-center justify-center text-white transition-colors" data-testid="footer-whatsapp">
               <Send size={18} />
             </a>
-            <a href={`tel:${PHONE}`} className="w-10 h-10 border border-[#262626] hover:border-[#A3E635] hover:text-[#A3E635] flex items-center justify-center text-white transition-colors" data-testid="footer-phone">
+            <a href={`tel:${TEL}`} className="w-10 h-10 border border-[#262626] hover:border-[#A3E635] hover:text-[#A3E635] flex items-center justify-center text-white transition-colors" data-testid="footer-phone">
               <Phone size={18} />
             </a>
             <a href="#" className="w-10 h-10 border border-[#262626] hover:border-[#A3E635] hover:text-[#A3E635] flex items-center justify-center text-white transition-colors" data-testid="footer-facebook">
@@ -689,7 +689,7 @@ const Footer = () => (
           </div>
           <div className="mt-3 flex gap-3 text-[#A3A3A3] text-sm">
             <Phone size={16} className="text-[#A3E635] mt-0.5 shrink-0" />
-            <a href={`tel:${PHONE}`} className="hover:text-white">{PHONE_DISPLAY}</a>
+            <a href={`tel:${TEL}`} className="hover:text-white">{PHONE_DISPLAY}</a>
           </div>
         </div>
 
@@ -744,6 +744,10 @@ export default function MuscleMint() {
       <Contact />
       <Footer />
       <FloatingWA />
+    </div>
+  );
+}
+   <FloatingWA />
     </div>
   );
 }
