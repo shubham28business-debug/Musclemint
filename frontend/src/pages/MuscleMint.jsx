@@ -26,6 +26,7 @@ const API = `${BACKEND_URL}/api`;
 
 const PHONE = "8668694153";
 const PHONE_DISPLAY = "+91 86686 94153";
+const TEL = "+918668694153";
 const WA_LINK = `https://wa.me/91${PHONE}?text=${encodeURIComponent(
   "Hi Muscle Mint, I'd like to know more about your supplements."
 )}`;
