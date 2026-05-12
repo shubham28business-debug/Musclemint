@@ -208,7 +208,7 @@ const Navbar = () => {
             className="hidden md:inline-flex mm-cta-primary text-sm"
             data-testid="navbar-call-btn"
           >
-            <Phone size={16} /> Call Now
+            <Phone size={16} /> {PHONE_DISPLAY}
           </a>
           <button
             className="lg:hidden text-white p-2"
